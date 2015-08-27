@@ -1,8 +1,6 @@
 # deep_q_rl tests
 
-![](https://habrastorage.org/files/fc3/deb/ae8/fc3debae838e4716bd900e3792dad825.png)
-
-![](https://habrastorage.org/files/16a/be1/d73/16abe1d73d0d4ae8b8b7875e864dee17.png)
+![](https://habrastorage.org/files/4e5/fc9/d2c/4e5fc9d2c0ff4273bf143f14a16de0d5.png)
 
 SHAs for the packages used:
 * deep_q_rl - f6e701bd695e82c13ac7bfd8a2db35a439f1535f
